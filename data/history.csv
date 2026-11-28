@@ -74,3 +74,28 @@ date,item_id,item,source,category,event,end_date,closed,yes_pct,best_bid_pct,bes
 2026-11-27,7121266,Top-5 Google searched 2026: Lula da Silva,polymarket_google_searches,Pop culture,Top 5 Most Searched People on Google 2026,2027-01-01,false,28.0,27.0,29.0,-2.0,2013,16732,11653
 2026-11-27,7155711,Iran blockade ends: February 28,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-03-01,false,32.5,32.0,33.0,-1.0,1667,28118,44348
 2026-11-27,7155713,Iran blockade ends: January 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-02-01,false,21.5,21.0,22.0,,4403,80578,63572
+2026-11-28,1339767,"Bitcoin 2026: Dip 50,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,33.95,33.9,34.0,4.9,66317,7461760,121726
+2026-11-28,1339768,"Bitcoin 2026: Dip 40,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,8.2,8.0,8.4,0.15,7203,3663891,126248
+2026-11-28,1345531,"Bitcoin 2026: Hit 90,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,2.6,2.5,2.7,-0.45,49475,3885451,124034
+2026-11-28,3128886,Iran blockade ends: December 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-01-01,false,13.2,13.1,13.3,-1.0,7670,7121859,188102
+2026-11-28,3848377,EPL relegation: Fulham,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,11.5,11.0,12.0,0.5,,9579,3292
+2026-11-28,3848379,EPL relegation: Hull City,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,44.0,43.0,45.0,-0.5,96.0,83369,8633
+2026-11-28,3848389,EPL relegation: Manchester City,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,47.7,46.4,49.0,-1.95,191.0,143682,6351
+2026-11-28,3848396,EPL relegation: Nottingham Forest,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,12.5,11.0,14.0,0.5,423.0,13307,4413
+2026-11-28,3848398,EPL relegation: Sunderland,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,25.5,24.0,27.0,-0.5,,17205,4064
+2026-11-28,4425380,Top-5 Google searched 2026: Lindsay Clancy,polymarket_google_searches,Pop culture,Top 5 Most Searched People on Google 2026,2026-12-31,false,81.0,80.0,82.0,-0.5,257.0,22929,7502
+2026-11-28,4425383,Top-5 Google searched 2026: Erling Haaland,polymarket_google_searches,Pop culture,Top 5 Most Searched People on Google 2026,2026-12-31,false,49.5,49.0,50.0,-2.0,10218,88294,15490
+2026-11-28,4425386,Top-5 Google searched 2026: Bad Bunny,polymarket_google_searches,Pop culture,Top 5 Most Searched People on Google 2026,2026-12-31,false,39.0,38.0,40.0,-2.0,2614,60954,4367
+2026-11-28,4906129,Iran blockade ends: March 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-04-01,false,50.5,50.0,51.0,,1791,963857,136317
+2026-11-28,5084162,Makes NHL playoffs: Ottawa Senators,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,82.5,81.0,84.0,4.0,235.0,13757,5020
+2026-11-28,5084163,Makes NHL playoffs: Philadelphia Flyers,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,13.5,13.0,14.0,1.0,,5159,7139
+2026-11-28,5084166,Makes NHL playoffs: Seattle Kraken,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,29.0,28.0,30.0,3.5,508.0,5609,2776
+2026-11-28,5084167,Makes NHL playoffs: St. Louis Blues,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,47.5,47.0,48.0,-1.0,94.0,23969,4779
+2026-11-28,5084169,Makes NHL playoffs: Toronto Maple Leafs,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,14.5,14.0,15.0,1.0,12.0,21999,5585
+2026-11-28,6907990,Iran blockade ends: December 15,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2026-12-16,false,5.5,5.0,6.0,-3.0,17441,251683,48290
+2026-11-28,6992350,Top-5 Google searched 2026: Jensen Huang,polymarket_google_searches,Pop culture,Top 5 Most Searched People on Google 2026,2027-01-01,false,66.5,66.0,67.0,-3.0,1116,65881,4769
+2026-11-28,701501,"Bitcoin 2026: Dip 55,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,59.5,59.0,60.0,3.0,36351,9843850,89336
+2026-11-28,701502,"Bitcoin 2026: Dip 45,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,13.2,13.1,13.3,0.05,232651,11346607,113512
+2026-11-28,7121266,Top-5 Google searched 2026: Lula da Silva,polymarket_google_searches,Pop culture,Top 5 Most Searched People on Google 2026,2027-01-01,false,26.5,25.0,28.0,-1.5,1654,18386,2841
+2026-11-28,7155711,Iran blockade ends: February 28,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-03-01,false,32.0,31.0,33.0,-0.5,290.0,28408,38477
+2026-11-28,7155713,Iran blockade ends: January 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-02-01,false,20.5,20.0,21.0,-1.0,3919,84385,63781
