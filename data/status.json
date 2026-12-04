@@ -1,15 +1,17 @@
 {
-  "run_time": "2026-12-03T07:33:12Z",
+  "run_time": "2026-12-04T14:56:14Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 8,
-  "items": 25,
+  "days_with_success": 9,
+  "items": 24,
   "new_today": [],
-  "gone_today": [],
+  "gone_today": [
+    "701501"
+  ],
   "sources": [
     {
       "name": "polymarket_bitcoin",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "polymarket_epl_relegation",
