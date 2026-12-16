@@ -1,10 +1,12 @@
 {
-  "run_time": "2026-12-16T02:24:22Z",
+  "run_time": "2026-12-16T17:18:25Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 20,
-  "items": 17,
+  "items": 16,
   "new_today": [],
-  "gone_today": [],
+  "gone_today": [
+    "6907990"
+  ],
   "sources": [
     {
       "name": "polymarket_bitcoin",
@@ -24,7 +26,7 @@
     {
       "name": "polymarket_iran_blockade",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "polymarket_nhl_playoffs",
