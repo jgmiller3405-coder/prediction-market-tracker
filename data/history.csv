@@ -605,3 +605,19 @@ date,item_id,item,source,category,event,end_date,closed,yes_pct,best_bid_pct,bes
 2026-12-27,5084169,Makes NHL playoffs: Toronto Maple Leafs,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,3.2,1.7,4.7,-1.8,,24947,8726
 2026-12-27,7155711,Iran blockade ends: February 28,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-03-01,false,15.5,15.0,16.0,,178.0,223726,162320
 2026-12-27,7155713,Iran blockade ends: January 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-02-01,false,8.5,8.0,9.0,,4021,576377,206653
+2026-12-28,1339768,"Bitcoin 2026: Dip 40,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,3.2,3.0,3.4,1.3,127280,9244863,115209
+2026-12-28,1345531,"Bitcoin 2026: Hit 90,000",polymarket_bitcoin,Financial,What price will Bitcoin hit in 2026?,2027-01-01,false,0.15,0.1,0.2,,64627,5827630,237457
+2026-12-28,3128886,Iran blockade ends: December 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-01-01,false,0.65,0.6,0.7,,50798,8878754,80401
+2026-12-28,3848377,EPL relegation: Fulham,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,33.5,31.0,36.0,4.0,128.0,12394,6851
+2026-12-28,3848379,EPL relegation: Hull City,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,8.0,7.0,9.0,,76.0,113702,17325
+2026-12-28,3848389,EPL relegation: Manchester City,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,50.15,49.7,50.6,3.45,7059,217692,60157
+2026-12-28,3848396,EPL relegation: Nottingham Forest,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,7.5,7.0,8.0,-0.5,,14578,14029
+2026-12-28,3848398,EPL relegation: Sunderland,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,24.5,22.0,27.0,1.0,190.0,22891,6566
+2026-12-28,4906129,Iran blockade ends: March 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-04-01,false,27.0,26.0,28.0,2.5,35767,1358795,122324
+2026-12-28,5084162,Makes NHL playoffs: Ottawa Senators,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,88.0,87.0,89.0,-0.5,91.0,19775,4262
+2026-12-28,5084163,Makes NHL playoffs: Philadelphia Flyers,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,11.5,11.0,12.0,,,9009,7082
+2026-12-28,5084166,Makes NHL playoffs: Seattle Kraken,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,18.0,16.0,20.0,-2.0,,9987,2395
+2026-12-28,5084167,Makes NHL playoffs: St. Louis Blues,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,47.0,46.0,48.0,-6.5,251.0,27461,3780
+2026-12-28,5084169,Makes NHL playoffs: Toronto Maple Leafs,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,4.0,3.1,4.9,0.8,90.0,25036,8112
+2026-12-28,7155711,Iran blockade ends: February 28,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-03-01,false,18.0,17.0,19.0,2.5,26732,250646,136314
+2026-12-28,7155713,Iran blockade ends: January 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-02-01,false,9.5,9.0,10.0,1.0,40043,616429,58475
