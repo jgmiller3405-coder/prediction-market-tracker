@@ -1,15 +1,19 @@
 {
-  "run_time": "2026-12-31T14:38:02Z",
+  "run_time": "2027-01-01T15:01:55Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 35,
-  "items": 16,
+  "days_with_success": 36,
+  "items": 13,
   "new_today": [],
-  "gone_today": [],
+  "gone_today": [
+    "1339768",
+    "1345531",
+    "3128886"
+  ],
   "sources": [
     {
       "name": "polymarket_bitcoin",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0
     },
     {
       "name": "polymarket_epl_relegation",
@@ -24,7 +28,7 @@
     {
       "name": "polymarket_iran_blockade",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "polymarket_nhl_playoffs",
