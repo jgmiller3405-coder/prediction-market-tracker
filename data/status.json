@@ -1,14 +1,10 @@
 {
-  "run_time": "2027-01-01T15:01:55Z",
+  "run_time": "2027-01-02T13:49:37Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 36,
+  "days_with_success": 37,
   "items": 13,
   "new_today": [],
-  "gone_today": [
-    "1339768",
-    "1345531",
-    "3128886"
-  ],
+  "gone_today": [],
   "sources": [
     {
       "name": "polymarket_bitcoin",

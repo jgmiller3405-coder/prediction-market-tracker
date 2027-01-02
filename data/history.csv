@@ -682,3 +682,16 @@ date,item_id,item,source,category,event,end_date,closed,yes_pct,best_bid_pct,bes
 2027-01-01,5084169,Makes NHL playoffs: Toronto Maple Leafs,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,7.3,6.0,8.6,-1.55,70.0,25781,11308
 2027-01-01,7155711,Iran blockade ends: February 28,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-03-01,false,18.5,18.0,19.0,1.0,7385,268088,97456
 2027-01-01,7155713,Iran blockade ends: January 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-02-01,false,8.5,8.0,9.0,,72146,766294,173754
+2027-01-02,3848377,EPL relegation: Fulham,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,30.0,29.0,31.0,-1.5,172.0,12646,3549
+2027-01-02,3848379,EPL relegation: Hull City,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,8.5,7.0,10.0,-1.0,618.0,117369,9737
+2027-01-02,3848389,EPL relegation: Manchester City,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,46.95,45.7,48.2,-0.5,4021,226075,57076
+2027-01-02,3848396,EPL relegation: Nottingham Forest,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,4.4,2.9,5.9,-3.1,190.0,14769,4567
+2027-01-02,3848398,EPL relegation: Sunderland,polymarket_epl_relegation,Sports,Premier League: Teams relegated (2026-27),2027-07-01,false,22.5,22.0,23.0,,20.0,22951,4146
+2027-01-02,4906129,Iran blockade ends: March 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-04-01,false,34.5,34.0,35.0,9.0,191933,1603651,145424
+2027-01-02,5084162,Makes NHL playoffs: Ottawa Senators,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,90.5,89.0,92.0,2.5,187.0,19990,4554
+2027-01-02,5084163,Makes NHL playoffs: Philadelphia Flyers,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,8.0,6.0,10.0,1.5,5.0,9117,4872
+2027-01-02,5084166,Makes NHL playoffs: Seattle Kraken,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,14.0,13.0,15.0,-0.5,113.0,10968,4074
+2027-01-02,5084167,Makes NHL playoffs: St. Louis Blues,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,46.0,45.0,47.0,-1.0,,27525,3304
+2027-01-02,5084169,Makes NHL playoffs: Toronto Maple Leafs,polymarket_nhl_playoffs,Sports,Which teams will make the NHL Playoffs?,2027-04-16,false,5.6,4.9,6.3,-1.7,1879,27660,10440
+2027-01-02,7155711,Iran blockade ends: February 28,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-03-01,false,24.0,23.0,25.0,5.5,62951,331034,78614
+2027-01-02,7155713,Iran blockade ends: January 31,polymarket_iran_blockade,Political,US announces end of Iranian blockade by...?,2027-02-01,false,12.5,12.0,13.0,4.0,287471,1050695,94632
